@@ -4,14 +4,14 @@ If you're familiar with Git and markdown, please follow our [Contribution guide]
 
 ## How to contribute without knowledge of git or markdown
 
-You can contribute to Knowledgebase with an article. DX Knowledgebase has two possible types of articles - [problems](https://developerexperience.io/problems) (that you have encountered) and [practices](https://developerexperience.io/practices) (the best practices to overcome problems). 
+You can contribute to Knowledgebase with an article. DX Knowledgebase has two possible types of articles - [problems](https://developerexperience.io/problems) (that you have encountered) and [practices](https://developerexperience.io/practices) (the best method to overcome problems). 
 
 ### How to compose an article
 
-1) Ask for or propose an article topic via email [dev@dxheroes.io](dev@dxheroes.io)
+1) Ask for or propose an article topic via email at [dev@dxheroes.io](mailto:dev@dxheroes.io)
 2) Name your article
 3) Write an article. Feel free to use your favorite text editor.
-4) Send us your article on [dev@dxheroes.io](mailto:dev@dxheroes.io). 
+4) Submit your article at [dev@dxheroes.io](mailto:dev@dxheroes.io)
 
 ### Tips on How to Write your Article
 - Use the active voice when possible
