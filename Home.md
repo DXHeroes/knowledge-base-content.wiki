@@ -1,8 +1,8 @@
 # How to Contribute
 
-If you're familiar with Git and markdown, please follow our [Contribution guide](https://github.com/DXHeroes/knowledge-base-content).
+If you're familiar with Git and Markdown, please follow our [Contribution guide](https://github.com/DXHeroes/knowledge-base-content).
 
-## How to contribute without knowledge of git or markdown
+## How to contribute without knowledge of Git or Markdown
 
 You can contribute to Knowledgebase with an article. DX Knowledgebase has two possible types of articles - [problems](https://developerexperience.io/problems) (that you have encountered) and [practices](https://developerexperience.io/practices) (the best method to overcome problems). 
 
