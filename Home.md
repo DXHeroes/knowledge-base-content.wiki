@@ -28,6 +28,7 @@ You can contribute to Knowledgebase with an article. DX Knowledgebase has two po
 
 ### Article Sections
 For Practice:
+* `TL;DR`
   - `What Is a %{name}`
   - `Why You Might Want the %{name}`
   - `Problems the %{name} Helps to Solve`
@@ -36,6 +37,7 @@ For Practice:
   - `Resources for the %{name}`
 
 For Problems:
+* `TL;DR`
 * `What Is a %{name}`
 * `Reasons for %{name}`
 * `Practices solving the %{name}`
