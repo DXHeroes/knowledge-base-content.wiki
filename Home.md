@@ -29,12 +29,12 @@ You can contribute to Knowledgebase with an article. DX Knowledgebase has two po
 ### Article Sections
 For Practice:
 * `TL;DR`
-  - `What Is a %{name}`
-  - `Why You Might Want the %{name}`
-  - `Problems the %{name} Helps to Solve`
-  - `How to Implement the %{name}?`
-  - `Common Pitfalls of the %{name}`
-  - `Resources for the %{name}`
+* `What Is a %{name}`
+* `Why You Might Want the %{name}`
+* `Problems the %{name} Helps to Solve`
+* `How to Implement the %{name}?`
+* `Common Pitfalls of the %{name}`
+* `Resources for the %{name}`
 
 For Problems:
 * `TL;DR`
