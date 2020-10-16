@@ -1,6 +1,6 @@
 # How to Contribute
 
-If you're familiar with git and markdown, please follow our [Contribution guide](https://github.com/DXHeroes/knowledge-base-content).
+If you're familiar with Git and markdown, please follow our [Contribution guide](https://github.com/DXHeroes/knowledge-base-content).
 
 ## How to contribute without knowledge of git or markdown
 
