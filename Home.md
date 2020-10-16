@@ -38,4 +38,5 @@ For Practice:
 For Problems:
 * `What Is a %{name}`
 * `Reasons for %{name}`
+* `Practices solving the %{name}`
 * `Resources for %{name}`
